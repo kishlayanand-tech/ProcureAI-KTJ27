@@ -69,10 +69,8 @@ ProcureAI unifies the entire procurement lifecycle into **5 structured, glassmor
 
 ---
 
-## 🚀 Run Locally
+## 👥 Team — **Arerona**
 
-```bash
-git clone [https://github.com/kishlayanand-tech/ProcureAI-KTJ27.git](https://github.com/kishlayanand-tech/ProcureAI-KTJ27.git)
-cd ProcureAI-KTJ27
-pip install -r requirements.txt
-streamlit run app.py
+- **👨💻 Kishlay Anand** — [`@kishlayanand-tech`](https://github.com/kishlayanand-tech)
+- **👩💻 Maitreyi Rawat** — [`@maitreyi755-commits`](https://github.com/maitreyi755-commits)
+
